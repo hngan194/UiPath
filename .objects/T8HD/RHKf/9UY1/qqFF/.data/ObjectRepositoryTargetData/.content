@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3KCTmHjMNUakuzIwoYxoCw" Reference="odp1DOy5HkmWfiSELJh_8w/qqFFsqLACESKF-7Jh9k1CA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmayxanh.com/quat/toshiba-f-lsa20-h-vn" CVScreenId="74668d52-96c1-4ed1-b3a0-f2e8d1bd9409" CvType="AnyWordGroup" DesignTimeRectangle="1157, 743, 224, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;strong' isleaf='1' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' isleaf='1' tag='STRONG' class='' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='.000' /&gt;" Guid="b3aabcaf-b1fb-4be5-9bc7-c5f036a6ccea" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Quạt đứng Toshiba F-LSA20(H)VN - chính hãng, giá tốt | Điện máy XANH' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="377d7672-7380-4cf3-a3da-fe07c1e4fda9" CvTextArea="1179, 564, 146, 17" CvTextArgument="Online Giá Ré Quá" CvType="Text" DesignTimeRectangle="1157, 712, 224, 23" FuzzySelectorArgument="&lt;webctrl type='' tag='B' class='' aaname='Online Giá Rẻ Quá' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Online Giá Rẻ Quá' /&gt;" Guid="343c4938-b863-4148-ab8c-57f7a51b2c5c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fd4011c5e3a86eb9dfe35efb1f024f41.png" xmlns="">0tJnQ1znaQEiGiIX9BEB48g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "RPA - File Explorer",
+  "Type": "Screen",
+  "Id": "HQk8uAL4uUykohnO7ovQFg",
+  "Reference": "odp1DOy5HkmWfiSELJh_8w/HQk8uAL4uUykohnO7ovQFg",
+  "ParentRef": "odp1DOy5HkmWfiSELJh_8w/0y8yNgSQvUK54U_EJw4Jfg",
+  "Created": "2025-09-28T01:50:44.1150456Z",
+  "Updated": "2025-09-28T01:50:44.1150456Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

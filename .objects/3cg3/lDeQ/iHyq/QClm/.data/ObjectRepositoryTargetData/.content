@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rS4ElxxEEUCjMHGHiFIgLA" Reference="odp1DOy5HkmWfiSELJh_8w/QClm2wB8iUSUgsSd-efddQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmaycholon.com/quat/quat-treo-toshiba-fwsa20hvn" CVScreenId="4316b10b-85f0-4727-8841-1092b0977722" CvType="AnyWordGroup" DesignTimeRectangle="1341, 697, 248, 53" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p&amp;gt;strong' parentid='product_detail' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='product_detail' tag='STRONG' class='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='.000Đ' /&gt;" Guid="e8f0c861-0872-47a7-9b0b-d68fe6c6a5d2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Quạt treo Toshiba F-WSA20(H)VN - Giá tốt, giao nhanh 2025' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1042, 602, 788, 190" FullSelectorArgument="&lt;webctrl class='box_price_layout_cost' parentid='product_detail' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl class='box_price_layout_cost' parentid='product_detail' tag='DIV' type='' aaname='  ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='TỰ TIN HOÀN TIỀN NẾU SIÊU THỊ KHÁC RẺ HƠN' /&gt;" Guid="6fea63fb-e19b-4732-84bb-f6271bc78f4f" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ec1e58021cdac389deeab98536a88822.png" xmlns="">065X5A1iMuUq7Dw4O2ExDuQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

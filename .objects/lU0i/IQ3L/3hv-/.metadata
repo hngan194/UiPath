@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Máy Lạnh Toshiba Inverter 1 HP RAS-H10E2(1)",
+  "Type": "Screen",
+  "Id": "3hv-D28o5EWJXYEHnS8yOA",
+  "Reference": "odp1DOy5HkmWfiSELJh_8w/3hv-D28o5EWJXYEHnS8yOA",
+  "ParentRef": "odp1DOy5HkmWfiSELJh_8w/IQ3L5e58pUG9MpGYeum4_Q",
+  "Created": "2025-09-28T06:36:04.1790709Z",
+  "Updated": "2025-09-28T06:36:04.1790709Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

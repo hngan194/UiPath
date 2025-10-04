@@ -1,0 +1,350 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="NK" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="NK_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable12" xmlns:sd1="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataRow6" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugade="clr-namespace:UiPath.GSuite.Activities.Drive.Enums;assembly=UiPath.GSuite.Activities" xmlns:ugam="clr-namespace:UiPath.GSuite.Activities.Models;assembly=UiPath.GSuite.Activities" xmlns:ugsm="clr-namespace:UiPath.GSuite.Sheets.Models;assembly=UiPath.GSuite" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.GSuite.Activities.Sheets.Enums</x:String>
+      <x:String>UiPath.GSuite.Activities.Models</x:String>
+      <x:String>UiPath.GSuite.Sheets.Enums</x:String>
+      <x:String>UiPath.GSuite.Sheets.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Drive.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.GSuite.Drive.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.GSuite.Activities.Enums</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Python.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow5</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable11</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable12</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="NK" sap:VirtualizedContainerService.HintSize="578.6666666666666,2554.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Int32" Default="1" Name="rowNumberNK" />
+      <Variable x:TypeArguments="sd:DataTable12" Name="HeaderDataTable" />
+      <Variable x:TypeArguments="x:Int32" Name="NonNullColumnsCount" />
+      <Variable x:TypeArguments="x:Int32" Name="FirstEmptyColumnIndex" />
+      <Variable x:TypeArguments="x:String" Name="FirstEmptyColumnLetter" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uga:ReadRangeConnections x:TypeArguments="sd:DataTable12" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" RangeInformation="{x:Null}" Spreadsheet="{x:Null}" TemplateBrowserItemFriendlyName="{x:Null}" TemplateBrowserItemId="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Read Range" HasHeaders="False" sap:VirtualizedContainerService.HintSize="520,292" sap2010:WorkflowViewState.IdRef="ReadRangeConnections`1_1" ItemSelectionMode="Browse" Range="NK" ReadAs="Values" Result="[HeaderDataTable]" UseConnectionService="True" WorkingWithTemplateSpreadsheet="False">
+      <uga:ReadRangeConnections.ColumnNames>
+        <x:Array Type="x:String">
+          <x:String>Column A</x:String>
+          <x:String>Column B</x:String>
+          <x:String>Column C</x:String>
+          <x:String>Column D</x:String>
+          <x:String>Column E</x:String>
+          <x:String>Column F</x:String>
+          <x:String>Column G</x:String>
+          <x:String>Column H</x:String>
+          <x:String>Column I</x:String>
+          <x:String>Column J</x:String>
+          <x:String>Column K</x:String>
+          <x:String>Column L</x:String>
+          <x:String>Column M</x:String>
+          <x:String>Column N</x:String>
+          <x:String>Column O</x:String>
+          <x:String>Column P</x:String>
+          <x:String>Column Q</x:String>
+          <x:String>Column R</x:String>
+          <x:String>Column S</x:String>
+          <x:String>Column T</x:String>
+          <x:String>Column U</x:String>
+          <x:String>Column V</x:String>
+          <x:String>Column W</x:String>
+          <x:String>Column X</x:String>
+          <x:String>Column Y</x:String>
+          <x:String>Column Z</x:String>
+        </x:Array>
+      </uga:ReadRangeConnections.ColumnNames>
+      <uga:ReadRangeConnections.FileIdBackup>
+        <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID0" StoredValue="Browse">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:ReadRangeConnections.FileIdBackup>
+      <uga:ReadRangeConnections.Item>
+        <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID0}" ConnectionDescriptor="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionKey="a7e1452a-d87d-4122-8ec6-f26f893464ac" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+          <ugam:DriveItemArgument.ParentIdFullPathHint>
+            <InArgument x:TypeArguments="x:String">
+              <Literal x:TypeArguments="x:String" Value="" />
+            </InArgument>
+          </ugam:DriveItemArgument.ParentIdFullPathHint>
+        </ugam:DriveItemArgument>
+      </uga:ReadRangeConnections.Item>
+      <uga:ReadRangeConnections.RangeMetadata>
+        <ugsm:RangeMetadataSlim ColumnStart="1" RangeType="Range" />
+      </uga:ReadRangeConnections.RangeMetadata>
+    </uga:ReadRangeConnections>
+    <Assign sap:VirtualizedContainerService.HintSize="520,118.66666666666667" sap2010:WorkflowViewState.IdRef="Assign_2">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[NonNullColumnsCount]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32" xml:space="preserve">[HeaderDataTable.Columns.Cast(Of DataColumn).Where(
+    Function(col) Not String.IsNullOrEmpty(HeaderDataTable.Rows(0)(col).ToString().Trim())
+).Count()]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign sap:VirtualizedContainerService.HintSize="520,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_3">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[FirstEmptyColumnIndex]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32">[NonNullColumnsCount + 1]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign sap:VirtualizedContainerService.HintSize="520,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_4">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[FirstEmptyColumnLetter]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">[Chr(64 + FirstEmptyColumnIndex)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <uga:WriteCellConnections ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" Cell="[FirstEmptyColumnLetter+&quot;1&quot;]" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Write Cell" HideCell="False" sap:VirtualizedContainerService.HintSize="520,344.6666666666667" sap2010:WorkflowViewState.IdRef="WriteCellConnections_2" ItemSelectionMode="Browse" RangeLocation="NK" UseConnectionService="True" WhatToWrite="[DateTime.Now.ToString(&quot;dd/MM/yyyy HH:mm&quot;)]">
+      <uga:WriteCellConnections.FileIdBackup>
+        <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID1" StoredValue="Browse">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:WriteCellConnections.FileIdBackup>
+      <uga:WriteCellConnections.Item>
+        <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID1}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+          <ugam:DriveItemArgument.ParentIdFullPathHint>
+            <InArgument x:TypeArguments="x:String">
+              <Literal x:TypeArguments="x:String" Value="" />
+            </InArgument>
+          </ugam:DriveItemArgument.ParentIdFullPathHint>
+        </ugam:DriveItemArgument>
+      </uga:WriteCellConnections.Item>
+    </uga:WriteCellConnections>
+    <uga:ForEachRowConnections x:TypeArguments="sd1:DataRow6" ConnectionAccountName="{x:Null}" Length="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" TemplateBrowserItemFriendlyName="{x:Null}" TemplateBrowserItemId="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" CurrentItemVariableName="CurrentRow" DisplayName="NK" EmptyRowAction="Skip" HasHeaders="True" sap:VirtualizedContainerService.HintSize="520,1542" sap2010:WorkflowViewState.IdRef="ForEachRowConnections`1_1" ItemSelectionMode="Browse" Range="NK" ReadAs="Values" UseConnectionService="True" WorkingWithTemplateSpreadsheet="False">
+      <uga:ForEachRowConnections.Body>
+        <ActivityAction x:TypeArguments="sd1:DataRow6, x:Int32">
+          <ActivityAction.Argument1>
+            <DelegateInArgument x:TypeArguments="sd1:DataRow6" Name="CurrentRow" />
+          </ActivityAction.Argument1>
+          <ActivityAction.Argument2>
+            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentRowIndex" />
+          </ActivityAction.Argument2>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="518,1251.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="linkNK" />
+              <Variable x:TypeArguments="x:String" Name="nkPrice" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Assign sap:VirtualizedContainerService.HintSize="484,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Int32">[rowNumberNK]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Int32">[rowNumberNK +1]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <uga:ReadCellConnections x:TypeArguments="x:String" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" Cell="[&quot;C&quot;+rowNumberNK.ToString]" CellValueType="Text" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Read Cell" HideCell="False" sap:VirtualizedContainerService.HintSize="484,292" sap2010:WorkflowViewState.IdRef="ReadCellConnections`1_1" ItemSelectionMode="Browse" RangeLocation="NK" Result="[linkNK]" UseConnectionService="True" WhatToRead="Values">
+              <uga:ReadCellConnections.FileIdBackup>
+                <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID3" StoredValue="Browse">
+                  <usau:BackupSlot.BackupValues>
+                    <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                  </usau:BackupSlot.BackupValues>
+                </usau:BackupSlot>
+              </uga:ReadCellConnections.FileIdBackup>
+              <uga:ReadCellConnections.Item>
+                <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID3}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+                  <ugam:DriveItemArgument.ParentIdFullPathHint>
+                    <InArgument x:TypeArguments="x:String">
+                      <Literal x:TypeArguments="x:String" Value="" />
+                    </InArgument>
+                  </ugam:DriveItemArgument.ParentIdFullPathHint>
+                </ugam:DriveItemArgument>
+              </uga:ReadCellConnections.Item>
+            </uga:ReadCellConnections>
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Máy Lạnh Toshiba Inverter 1 HP RAS-H10E2(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,446.6666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="d4702a2d-7cb5-4936-80b3-f93e060c879f" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,195.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NGetText DisplayName="" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,132.66666666666666" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="d4702a2d-7cb5-4936-80b3-f93e060c879f" TextString="[nkPrice]" Version="V5">
+                      <uix:NGetText.Target>
+                        <uix:TargetAnchorable BrowserURL="nguyenkim.com/may-lanh-toshiba-inverter-1-hp-ras-h10e2kcvg-v.html" CVScreenId="be624386-c1bc-48e0-a6d7-c28b3b02aafe" ContentHash="IzstWLcV20u-8ED8-K49qg" CvType="AnyWordGroup" DesignTimeRectangle="1151, 625, 243, 51" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='tygh_main_container' parentname='product_form_103450' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='tygh_main_container' parentname='product_form_103450' tag='SPAN' type='' class='nk-price-final' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:parentname='fuzzy' fuzzylevel:parentname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="60c625eb-a1ef-44a2-8105-3452146e6d2b" ImageBase64="" InformativeScreenshot="e91bdf11c3b57d206f1f4445b00ac76e.png" Reference="odp1DOy5HkmWfiSELJh_8w/2SfL9a9r30Gani9xfl4lnQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy Lạnh Toshiba Inverter 1 HP RAS-H10E2KCVG-V Giá Tốt | Nguyễn Kim' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NGetText.Target>
+                    </uix:NGetText>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="r1XJZm2tW0yge72olnsGrg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAABJbSURBVGhDvZkHWFTX1oYxifQqJaY9id4kagRFkSbYg0oXREVREXs0KlFARBAFqdKNHWOJ3ajR2BCBgZmBoc4wlTLYo9Hkv9yUm/vfkMz3r31mBiHReP/E3PU83zOH0+Z711p7n7MHg+cRdmFLogcWnOEN/ULV6VjW0eVYeROOlTdIalI7HKta4cRXwUmgwHtXhJ2DT32hfisz55zZ8OHeulv898MhbHn00KN16uEVDzTOvAcYxrsHJ94dOFXe0pnvwFAyP7SqjQBUcOQrCUBGkmJ4tQTONY0YIaqDSzW/a+iRT8QWzo7/HRiHsA+ih39xq9OF93eM5H2NEbyHYADDCWAYB3DnVwCtJAagIGkBnATNWoCaBoyqq4FrvQCeTeXwqPqs87W5wdG6r3q+Ye7k6e18Rv3AlfcdRvE64cL7Hw6g2zwZH1Z5m8Tap4NE5jmAFq348h4AEqpCEwcwslYEj0YeqRzekhKMl12AF2//A+uRg55fRQbE7ih2rfhOw8y78r4lgH8QgLYCzpX3SQxAa95J3/eV1DqVlP1KBqDgpAVoJokxTNhEVagjgGqqQBUHMLb5IgcwWXkCU1WfapzSoop1Fv54OO2rEbvz/gk33vdknmWfmddmf2QltQ8BDNcBOFHmHwMw8yoyruTMv1clpyrICIIBNBFAow5ABPeGcng2XscYyWVMlJ/FFNUJBLR/QtoPn4pUtc7K/z+cjyrU7rwf8RiAZb+TRACVj0hfEcCXBHCXAG5wANrWoayT+fcqmXG95CQpJ0eqAINwrqmlMSCAW30lB+AtZgBn4EMV8G87gCD1XoTeLEKIKuN709es39TZ+s9iBJn35P2LzOsBWPv8gzPvwpl/2A3AWmcYl32WeX3f643Leqg3wDBhPUaKqIXq9ABXdADH4deqB9iOWXdyMLM95UedtWfHsH11YmbeoxvghycAfIURZN6ZG7z63m/Vtg7NOtqMM9PN3cYfS9tGI2pEGFXLhxsHcI1aiMaA9Ax8Ww4ioG0fgtU7MeNWLsLvZGLel5sRKlr+7Hb6W+zu4tG8f0MLwMwzfU8A3xIAa59vugFGcv1/C8OqqH2qtA8sNudrB63evF6/BmjEcGEtXEQMoIwASqgCF/G+/DimKA/pAHYg7GYeZt/JIIBkRD3cAJ9Dged0Vn8bFk6jvT0r/q0ZzftfDsCTzHuQeXfKvhtlnwOoZACsfdjsc7cHAFWAm/NpsHLSGn2auDFQLaIqVHMAoxsvcdnXAhzkzE+/mUPmU0lpmHc/CYsexmDJo1Wa/u79nzzFup65+4BlvzfADzqATjheuIu3D8sxoLgJA/aTPmmkzzq8c1KCIVdbegDIfhdgKM1ErP+dq6upAjSFNlyl7F/AuObPMFF6Ar6qYgS2fYyQjjxqoUwC2ILI++uZeXzwzRLMl868o7P8OF4JWx3txfuJzOsBfuQ09PQ9vJpRAevVn8JyJWnNCVivPQWb2LNarTsNm7XHYbP6MOw+OoQ3tpfinc+bnmhcL0c+G8QNBFBDADy4113jKjCm6Szelx2mChxAQOsuTO/IQvjtFMy9uwGRX67D0kcrOYAPvlmEYcuH9H5iu3/xdacXr4ueglqI4Z9/A5uYszBfeQwW0WdhGXMBVnGXYL2hBNYbr8EmqRT9Nl2HLadSUgnsEq/AdsN52K49CocNR/HOJfFvzA/lS2gWaiKAeoyo5sNVVAaPustk/nOMl5yCj+wAfJW7EdhaiBB1NmbcSMWcOxs5gMVfrcDSh4ux/FEUFiinP9BZNzB4lbLvrTPvUfYvvJ7XCLOVp2D20XmYr7sEi/UlsEwog1VSJaw3C2CTUg2brTXoR7JNF8EunT7TqmG3lQ/71ArYb7kO+8SLsCOQ1/IuYwivdzux7DsJ6rgWchWVcgBjG09jguQYBzBFvo8ACqgC6Zh5Iwlzb8dg/t1oLLy/AsseLsLyh/Ox4usIvOJupx0LLkdb1d68n+FZ9m/0S6qA6ZoLMFt3GeZx12CewINFkhBWm0WwSm2AdXoTbDIl6JclRb9sKWy3SWFHss+R0GcT7LPrYZ9ZA4c0PhxSy2CfcB79U852Q3D9L6iFs1CIkdXlBFBCABcxpvEEJogPwad5D6bKd8JfmYeQtq2Y2ZGAObfWIfLeaiy8txiLv4zC8q/mYMWjcPgd8tLOSF4VXRpm3paya7L2CkxirsE0vgLmiUKYJ9fBIqURlmlSWGXIYJWtgM02FfrltqBfXits85laYEeyL1DCPl8B+7xmOOQ0wSFLBIf0KthvuoL+aRc4CEd+IwGIMFwgoBbiYVTNNQI4h7FNxzBRvA+Tm3fAT5GPQGUGprUkI/xGHCJursH8Ox92Ayy9H4FlD2YhSu73gNpnTfQYyr49ZdZ4XSlMYstguoEP0yQRzDY3wjxVCot0OSwzVWS+FVbbWmGd2wabvHb0yycVqGFbqIZdYTvsi9SkNlIrHAqVcMhvxss5DXg5UwiHzSV4vaiUFjY1ZJ6PEcJyuAhL4C76HO61BNBwiAD2YrKkAFObcxGoSENISyJmtMdidscqzLu5BAvuLMGie/MJYDYHsOz+NI2By5468XvHH8EopgLGcZUwjhfCJKkOppvFMEuVwTxNCYuMFlhktcIyu40A2mGV0w7rPDVs8jsIgIlBdMCuqAP22zso+5IfLOak7zedGLXWdEJkjOXs1MN2W0q/s0++infPVsNZUImRwqsEcBkeotPwrD2lA9hNAPmYKslCkCKZ3oHiENYah3D1asxRL8W8G1GIvDUPi++Fk/kwBgCD0Vf+qbFIboRRnABG8dUwTqyHSbIEpikymG1Vwiy9BeYZrQTQDovsdlhyAGpY5aq7IWwYBAHY5rXh9ZWffsX15RPCMjz5SP/0K3Dml2Ck4CJGCc/BrfokvGoPYmz9HkxsKMCkxjz4SlIQJN+EEGUMZrSsQnjbUkSoFxFAJAFEIOrWTIKYjiX3gmDgdOJrGK6vIfO1MN7YAONNEphskcEkVQnTNBXM0lpgltEG88y234WwWl8Oy7ErynVenxqWs5KPD7lQARfBBbgKT8Gj+gi8aw9gXP1OAsiFT1MmpopT4CdJRLBsHUKVH2GGahlmty3AXHU45t+YiQU3p2PhrWlYfJcA3tx7D4bxdTBMaIBRogRGyTIYb1ESgAomaa0wTddKD2GeRSC/grD88DxMJyT8oPP4zHjn8CWNC/8zuAsPkg4QwB6MrduB8fWFmNyYQhXYBH9JLIJkMZiuXEFahvBWBjAb8zrCCSCMAIKx+HYADGzJSN+EJhhuFMNwk5QAlDAiAOPUFphsJTEIHciTICxiy2HmsxlGzrOP6fw9MxzzD91w5R+Gm+AQPAhgdA0B1OZjYl0qJtVtxtSmOPiLoxHUvBLTpMsQKltIAPMQ0RaOeeowRHaEYuHNACy65QcDq8xWAhCjb6KUAOQwTFbAaLMKRiktjyG2PgViYy2Z3wQzv0z0fXtSvM7fM+Nvq9cfdeVT9gXF8BTuhJcwF+Nq0jFRlIxJtRvhUxcH38Y1CBCvwLTmKIRIF2CGIgLhqpmIaA3FvLZARKr9MUc8qdPgpYRmvETm+ybK0HeTggCUMGQAWx5DWNFAHlzQAq/dKnjtoXf97TT3Z9IYCcqGmX8WzAPzGUCszt8zw9zpbW+3ql3wqCqEp2A7BzBGmIoJNYkEEE8AMfBtWIWAxiUIFkcSQCRmKmYhXBGCOS0hWoB2f0zYOeKcwYsb5QQgw0tJcg6gb7KKA2Dy2atE0TUFyhvkaJY2Q6WQcmLb5SIxth8rwdS4IzCf9jEBvL9O5++ZMSBuTrF7ZYEWoGobvASZHMB4YTwmidZjSu1K+NUvI4BFBDAfIZJwTJeGY5Y8GLOVwYhQ+WNui6/G7FXjNwlABg4iSUFSEoQSwwsUOC1Q4NaNdk4tShlkzU2Q6sS22T798dMl9F4fkdGo8/fMGPFFZqc7L48AcgkgC978LRgrSMR4QSwm1ayDj+hD+NYtRGBjJAIb5mCaeDZCJSGYLgnGTGkAZsun0sLGlcfdrM8GSdeLiXK8mKjkAGbsl6KlRYWO9hZIJGJOclkzWlsUUJFpphaVHHKpBBJxI6cbdK5KqUBwcGAUd9PfideXBGS4VRTSGoPMV6bAq3ITvKuSMZa/AeP4azGxOhqTRcsxtTYK/vXzEEQAwQ0zECoORlhzEAcQ1jDl8fq4z9qazhc2KghAgdBiKW7fVHOGmXGWaZVChoZ6Ec6dOY2D+/fh4Cf7uO3G+lrumFTCIJroGglXjaCgwAW6W/8mDB1s3hxVtk3jVp4J94o0Wm8kE8BGeFfGk/l1HMAk4XJMrlmEydWR8BXNQUBdGAFMx7SGYIQ2BSJENOVH01eodboj4iDvhQQFHHPllGUl5HIZmsk8M8YMll+/htzsTKSlbEbG1hRObDtvWxZ45de7IZolDIIbJ12DBw8aobt7r2AArqUpXW7lafCo2ALPikR6hd9AALFkfg0m8JdjEp+ZX4Ap1RHwrZmFwPowBNWHIKQxGH4lPg9Mepln4Tov+oUEOU7xJN1twwwp5VKIhHxsy0xHVvpWDiInK4MT22b72HadSAgFGZcRAKvEDXUrjh05XEt37qP9gt7Rb7zTLLfSTV2eFRsxuiIeXhWxBBCDcVUrCGApAUThfUEUpgjnEMAMBNSGIKguSOOWM+rpi/nx26Ua1jratmEA2kF65PABpKdu4QwzED0A29ZX5cTRT+lcOXcNu5ZBsFby9hrtq7v9E+ONxeMzRh5Zova4uurHMbxVGFf5ASZULcHEqoXwEcwlhWvGXwh64JTgXGzS3+T3f9QqOl/9w62bHbrsa42wKuwoKuAy3dN8T4jMtFTs3rGdBvRjcAZwm+6Vm19wUXf7vzZMTIzNKqqq/s5lUWeCGWoWN+DjwvzfBWDHGCSDZdewT3Z9q0qBMr5IY2Td/13d1/x1MWjQu870xT+zDOqlHQPN2L93Nzdo9YZ7mmef7NiB4r1s4HLX6K/XTrFNcFx2WGM0NCRD91V/TXi4u73P+p0yp2EV4B5YZIbtu3b1EtfnPQdwT7Fj169d6QHArtW2IEvAuLXHYTl9LywCCzpftH37T/3e/5LNAG+jt8b89p8fbq6jJugM/MIAtP2shWAmjh89jK1bkrtbiYn1Ptt36vhR7hy9eW0baSHYPcfoADiF7oFFQF6nyYi5xX1M+v3HvzQbD/bPsJiQoLbxz4WNfw5MBvn2rujAgQOGUL930ZdryATpMYTe1MUL57BzeyHyc7I57fq4CJcvnqfpU9LrvJ4txJ4l1EK9ACxDd8MqZBcnS7+cTvPx8WIz7zU8w4ETog0Hjo82Ipm6Ljpn7rmKZzk1vdPKP09jHZAHJgZg7bdN85LNW70raWhoaFx2veQetYyGVeGxGa0x1krqNhUkTfWoqihDFa+M225vU3LHfg3ADWKaEMoFtbCdVfxUAKtpO0k7SB/DKphpO6yDikiFsA5kKiDj+Zx5PYCp04wn/8emIC/nzO2b7b+QsZ/ICIE0ca3BTJVcvohP9u1BUX4u8nO3cRUozM/h9rFj7BxtGzEI7eBl02jRcVpihu17bgAW3mvFOru/jXHjxgZyD7Km+i6qgob6VyPk87BrRxH3IGOzTXZGWi+xfezYbjqnml+le6XQPwfaMSX+1HMDYGNAZ/XJ0Yfi5ImjjR3UKpTRLl55KbZlpGuYyafNQEzsGDtnW2YGKum9SC6Tcq8jJ6/wyTy1z3MAeKZ5fQwZMtilvVX5M73bdNFM83N2ehozqGHmej4D9NLOSAwiSztDZWWivk6EttYWuHxIs89zADAfE/P0tnlShE0PXXTy2BGW1V+oTbp0ZglCa/axea1yyDT7O5s+M7amgl07O/1zWMzY/6cArAIKNMaDA/7YA3CUy8hF9Kr8U1FeDstsFwMhgF9IumroRKazsyj7mZk0wHOQl5uL0UsLYRG6CxZ6838AwHJy6oMX+w38c//kfu21V12iV62sZu9CTGzm0WaeQaRr2Dbbpz++JnMf3kgUgi2MjJZcgFnIDs6s1jwZZ3oGgKVfVid7DugsPJ9wHDo0eP7ciJNJCfG3qRI/sUUME9tOTN7yaH7ynu8dk0o1fTbI0YcWRWxhxK3uNkhhtLIMpvNoLFBmLckwJ6qOVQgZ1wFazD4Ii4mJHexBpvvKvyb69u1r4mBv/y49tccy2dvbD2L7dIe5RZFBxAGeAS1P+8Q3dzEI/TKVrbUN4xpgFCuCSXQlrNeU/vzyhxe+7T+nQKC7+k+EgcH/AV9DWPgsKtu9AAAAAElFTkSuQmCC" InformativeScreenshot="ae5fa22fcfa159b4940bd30bc1d67895.jpg" Reference="odp1DOy5HkmWfiSELJh_8w/3hv-D28o5EWJXYEHnS8yOA" Selector="&lt;html app='msedge.exe' title='Máy Lạnh Toshiba Inverter 1 HP RAS-H10E2KCVG-V Giá Tốt | Nguyễn Kim' /&gt;" Url="[linkNK]" Version="V2" />
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+            <uga:WriteCellConnections ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" Cell="[FirstEmptyColumnLetter+rowNumberNK.ToString]" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Write Cell" HideCell="False" sap:VirtualizedContainerService.HintSize="484,335.3333333333333" sap2010:WorkflowViewState.IdRef="WriteCellConnections_1" ItemSelectionMode="Browse" RangeLocation="NK" UseConnectionService="True" WhatToWrite="[nkPrice]">
+              <uga:WriteCellConnections.FileIdBackup>
+                <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID4" StoredValue="Browse">
+                  <usau:BackupSlot.BackupValues>
+                    <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                  </usau:BackupSlot.BackupValues>
+                </usau:BackupSlot>
+              </uga:WriteCellConnections.FileIdBackup>
+              <uga:WriteCellConnections.Item>
+                <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID4}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+                  <ugam:DriveItemArgument.ParentIdFullPathHint>
+                    <InArgument x:TypeArguments="x:String">
+                      <Literal x:TypeArguments="x:String" Value="" />
+                    </InArgument>
+                  </ugam:DriveItemArgument.ParentIdFullPathHint>
+                </ugam:DriveItemArgument>
+              </uga:WriteCellConnections.Item>
+            </uga:WriteCellConnections>
+          </Sequence>
+        </ActivityAction>
+      </uga:ForEachRowConnections.Body>
+      <uga:ForEachRowConnections.ColumnNames>
+        <x:Array Type="x:String">
+          <x:String>SKU</x:String>
+          <x:String>Tên sản phẩm</x:String>
+          <x:String>Link</x:String>
+        </x:Array>
+      </uga:ForEachRowConnections.ColumnNames>
+      <uga:ForEachRowConnections.FileIdBackup>
+        <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID2" StoredValue="Browse">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:ForEachRowConnections.FileIdBackup>
+      <uga:ForEachRowConnections.Item>
+        <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID2}" ConnectionDescriptor="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionKey="a7e1452a-d87d-4122-8ec6-f26f893464ac" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+          <ugam:DriveItemArgument.ParentIdFullPathHint>
+            <InArgument x:TypeArguments="x:String">
+              <Literal x:TypeArguments="x:String" Value="" />
+            </InArgument>
+          </ugam:DriveItemArgument.ParentIdFullPathHint>
+        </ugam:DriveItemArgument>
+      </uga:ForEachRowConnections.Item>
+      <uga:ForEachRowConnections.RangeMetadata>
+        <ugsm:RangeMetadataSlim ColumnStart="1" RangeType="Range" />
+      </uga:ForEachRowConnections.RangeMetadata>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uga:ForEachRowConnections>
+  </Sequence>
+</Activity>

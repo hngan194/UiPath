@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Cl2w4kisiE6hOAZGgPhFGQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmayxanh.com/may-giat/toshiba-inverter-12-kg-aw-duk1300kv-sg" CVScreenId="75c3a188-e79f-446e-bb46-2e6a9e1a7ad2" CvTextArea="1190, 524, 388, 27" CvTextArgument="SÀN PHÁM NGÙNG KINH DOANH" CvType="Text" DesignTimeRectangle="1192, 525, 645, 31" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;strong' isleaf='1' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' isleaf='1' tag='STRONG' class='productstatus ' aaname='SẢN PHẨM Ngừng kinh doanh' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='SẢN PHẨM NGỪNG KINH DOANH' /&gt;" Guid="714fd9fa-21a1-4f88-976c-1d0e3f12f4c0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy giặt Toshiba Inverter 12 kg AW-DUK1300KV(SG) - giá tốt, trả góp 0%' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ac51144d55d2d2d461829e9d568af2d4.png" xmlns="">0fafnuRb11ESGZ6YLllOgug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

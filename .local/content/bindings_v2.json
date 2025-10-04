@@ -1,0 +1,221 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Read Range",
+      "activityId": "ReadRangeConnections`1_1",
+      "resource": "Connection",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac",
+      "id": "Connectiona7e1452a-d87d-4122-8ec6-f26f893464aca7e1452a-d87d-4122-8ec6-f26f893464acFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "a7e1452a-d87d-4122-8ec6-f26f893464ac",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-sheets",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Read Range",
+      "activityId": "ReadRangeConnections`1_1",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.Read Range",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.Read RangeDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "Select the spreadsheet to read from or use a variable/URL or ID and define a spreadsheet template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Read Range",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    },
+    {
+      "activityDisplayName": "Write Cell",
+      "activityId": "WriteCellConnections_2",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.Write Cell",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.Write CellDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "The Google spreadsheet file to use"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Write Cell",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    },
+    {
+      "activityDisplayName": "CL",
+      "activityId": "ForEachRowConnections`1_1",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.CL",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.CLDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "Select the spreadsheet to read from or use a variable and define a spreadsheet template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "CL",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    },
+    {
+      "activityDisplayName": "Read Cell",
+      "activityId": "ReadCellConnections`1_1",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.Read Cell",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.Read CellDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "The spreadsheet from where the cell will be read"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "The spreadsheet from where the cell will be read"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Read Cell",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    },
+    {
+      "activityDisplayName": "DMX",
+      "activityId": "ForEachRowConnections`1_1",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.DMX",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.DMXDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "Select the spreadsheet to read from or use a variable and define a spreadsheet template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "DMX",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    },
+    {
+      "activityDisplayName": "Meta",
+      "activityId": "ForEachRowConnections`1_1",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.Meta",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.MetaDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "Select the spreadsheet to read from or use a variable and define a spreadsheet template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Meta",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    },
+    {
+      "activityDisplayName": "NK",
+      "activityId": "ForEachRowConnections`1_1",
+      "resource": "Property",
+      "key": "a7e1452a-d87d-4122-8ec6-f26f893464ac.NK",
+      "id": "Propertya7e1452a-d87d-4122-8ec6-f26f893464ac.NKDanh sách sản phẩmFalsehttps://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "Danh sách sản phẩm",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "Select the spreadsheet to read from or use a variable and define a spreadsheet template with the range columns. With a template, the activity can generate the ranges and the columns"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "NK",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.a7e1452a-d87d-4122-8ec6-f26f893464ac"
+      }
+    }
+  ]
+}

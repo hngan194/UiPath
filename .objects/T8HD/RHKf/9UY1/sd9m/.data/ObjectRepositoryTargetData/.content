@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7HMD_L40_U6tZD8SB4I0hQ" Reference="odp1DOy5HkmWfiSELJh_8w/sd9mCuRoDUOZTMVFfDDJYA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmayxanh.com/binh-dun-sieu-toc/toshiba-15-lit-kt-15ds1pv" CVScreenId="47823a23-c6b2-4816-a5b0-ba8b3d117850" CvType="AnyWordGroup" DesignTimeRectangle="1145, 333, 100, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='box-price-present' tag='P' /&gt;" Guid="3e68ed64-9e87-4f15-bcca-893d16f9d8fe" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bình đun siêu tốc Toshiba 1.5 lít KT-15DS1PV - giá rẻ, giao ngay' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="47823a23-c6b2-4816-a5b0-ba8b3d117850" CvElementArea="1379, 787, 23, 19" CvTextArea="1143, 788, 234, 16" CvTextArgument="Giá tai Thành phó Hò Chí Minh" CvType="ArrowButton" DesignTimeRectangle="1145, 302, 517, 19" FullSelectorArgument="&lt;webctrl id='location-detail' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='location-detail' tag='DIV' type='' class='box04__txt' aaname='     Giá tại  ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Giá tại Thành phố Hồ Chí Minh' /&gt;" Guid="35977d21-30ed-45e2-9e2a-d8bffb4b1cd3" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5c4df35742aebc7dd03accf6c29106b7.png" xmlns="">0znKBz0N5H0mXK0-OSt4XEw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

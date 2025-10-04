@@ -1,0 +1,139 @@
+{
+  "assemblyStates": {
+    "Studio.Generated.TypedDataTable11": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable11",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|T1PNoYwrqgwDVLtfmj7L5e0Sq02OEbqHPC8RFhICuUU|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable11"
+      }
+    },
+    "Studio.Generated.TypedDataRow10": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow10",
+        "hash": "ForEachRowConnections\u00601_1|DataRow|pmnCCEDP1VSX4VujOfjgN6vceLvGL3u5uoAD6k0GJE|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow10"
+      }
+    },
+    "Studio.Generated.TypedDataRow4": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow4",
+        "hash": "ForEachRowConnections\u00601_1|DataRow|a09p4MSMRLcePJaPdyWYDlE6qyxLiWoXguMlVM5VZJI|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow4"
+      }
+    },
+    "Studio.Generated.TypedDataTable12": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable12",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|R5F6gfFNBIsztpa0Sj4D0ZC4uU4Qktu8RjPgYJnfKjg|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable12"
+      }
+    },
+    "Studio.Generated.TypedDataTable13": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable13",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|dp9lnbzsTu0fLagQ12V4bdJpBiAm2HHGjOhBECeI10|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable13"
+      }
+    },
+    "Studio.Generated.TypedDataRow2": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow2",
+        "hash": "ForEachRowConnections\u00601_1|DataRow|dtikVQw1k8t6UYNdvTSgGp9EPOQuGxBY3kByZ3Q|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow2"
+      }
+    },
+    "Studio.Generated.TypedDataTable9": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable9",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|o1WhVLA4lRtVsTiD3onRYvh7QaWR1DKYo9SJ33OlA|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable9"
+      }
+    },
+    "Studio.Generated.TypedDataTable8": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable8",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|ZOfs0uwSOo5KxHubRIz4Zj9KShNPN6aG8Equzm83o|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable8"
+      }
+    },
+    "Studio.Generated.TypedDataRow5": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow5",
+        "hash": "ForEachRowConnections\u00601_1|DataRow|ZOfs0uwSOo5KxHubRIz4Zj9KShNPN6aG8Equzm83o|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow5"
+      }
+    },
+    "Studio.Generated.TypedDataRow3": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow3",
+        "hash": "ForEachRowConnections\u00601_1|DataRow|T1PNoYwrqgwDVLtfmj7L5e0Sq02OEbqHPC8RFhICuUU|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow3"
+      }
+    },
+    "Studio.Generated.TypedDataRow6": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow6",
+        "hash": "ForEachRowConnections\u00601_2|DataRow|ZOfs0uwSOo5KxHubRIz4Zj9KShNPN6aG8Equzm83o|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow6"
+      }
+    },
+    "Studio.Generated.TypedDataRow7": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataRow7",
+        "hash": "ForEachRowConnections\u00601_3|DataRow|ZOfs0uwSOo5KxHubRIz4Zj9KShNPN6aG8Equzm83o|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataRow7"
+      }
+    },
+    "Studio.Generated.TypedDataTable14": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable14",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|tiURnxp2kIaaotDICSmvw0Qvt3zgiL1xaqe946OvE|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable14"
+      }
+    },
+    "Studio.Generated.TypedDataTable1": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|E25bRQDbywRNQOjqxO1JhhAfqq2xaoIfEzUCrLyc|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    "Studio.Generated.TypedDataTable15": {
+      "namespace": "System.Data",
+      "providerName": "TypedDataTable",
+      "key": {
+        "name": "Studio.Generated.TypedDataTable15",
+        "hash": "ReadRangeConnections\u00601_1|DataTable|Cou9YgcrEbRK9hp5ElCsDTEzOarWpY6Kz2p1CSOKD0s|M8QgJnMcDYq2DQeuuBU0Jk546eYbnq2FCcwUoYRi4Ss|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable15"
+      }
+    }
+  }
+}

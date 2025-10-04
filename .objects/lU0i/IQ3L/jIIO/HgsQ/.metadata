@@ -1,0 +1,14 @@
+﻿{
+  "Name": "10.790.000đ",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HgsQlgQME0-wmAITtko_Qg",
+  "Reference": "odp1DOy5HkmWfiSELJh_8w/HgsQlgQME0-wmAITtko_Qg",
+  "ParentRef": "odp1DOy5HkmWfiSELJh_8w/jIIOJJLyQESIUgs3YKf8PA",
+  "Created": "2025-09-28T04:52:24.6915695Z",
+  "Updated": "2025-09-28T04:52:24.6915695Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

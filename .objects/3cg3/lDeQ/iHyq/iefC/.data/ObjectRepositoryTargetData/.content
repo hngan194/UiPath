@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AbF-eZeOqk6C9E3ue3AxCw" Reference="odp1DOy5HkmWfiSELJh_8w/iefC8ldpxEi9q7Fd9Hj80Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmaycholon.com/may-giat/may-giat-toshiba-inverter-15-kg-awdum1600lvsg" CVScreenId="37247368-25e2-4aef-bec0-17878d1c70a1" CvType="AnyWordGroup" DesignTimeRectangle="1247, 691, 152, 34" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='price_sale' parentid='product_detail' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl class='price_sale' parentid='product_detail' tag='STRONG' type='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;" Guid="867d8f52-5e22-4904-b418-5f8affa96780" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy Giặt Toshiba Inverter 15 Kg AW-DUM1600LV(SG) chính hãng 2025' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1042, 683, 788, 78" FuzzySelectorArgument="&lt;webctrl class='price_block' parentid='product_detail' tag='DIV' type='' aaname='Giá Online : Rẻ Hơn ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Giá Online : Rẻ Hơn 9.490.000đ-10% &amp;#xA;&amp;#xA;Trả góp 0%&amp;#xA;&amp;#xA;(Gọi 1900.2628 để nhận Voucher đến 2 triệu)' /&gt;" Guid="79d326ce-1d08-4242-b954-dc377dd4b1b3" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="70656f5a9a64f15654acfc542b37ed2d.png" xmlns="">0_I_6FNNCYEWh_kZpVJ5ABQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DJA1c8JYoUavTmTp00pXLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nguyenkim.com/may-lanh-toshiba-inverter-1-hp-ras-h10e2kcvg-v.html" CVScreenId="0ba3eb68-dec5-436b-9e3c-0d7751d77377" CvType="AnyWordGroup" DesignTimeRectangle="1151, 627, 243, 51" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='tygh_main_container' parentname='product_form_103450' tag='SPAN' /&gt;" Guid="dd7f8a76-30c1-4aad-a210-14de563b0b5f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy Lạnh Toshiba Inverter 1 HP RAS-H10E2KCVG-V Giá Tốt | Nguyễn Kim' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7a8bb3593ade4650641ccd6019bc80ec.png" xmlns="">0dvra7tjNCkaKPZxkgKlmUw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

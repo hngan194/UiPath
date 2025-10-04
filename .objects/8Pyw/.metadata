@@ -1,0 +1,12 @@
+﻿{
+  "Name": "RPA - File Explorer",
+  "Type": "App",
+  "Id": "8PywFaM2QUiiYX4CmDUF1A",
+  "Reference": "odp1DOy5HkmWfiSELJh_8w/8PywFaM2QUiiYX4CmDUF1A",
+  "Created": "2025-09-28T01:50:44.0824565Z",
+  "Updated": "2025-09-28T01:50:44.0824565Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

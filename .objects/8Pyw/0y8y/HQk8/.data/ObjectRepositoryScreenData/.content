@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="e3w_Nw_TcUip-8Pp9r2yzg" Reference="odp1DOy5HkmWfiSELJh_8w/HQk8uAL4uUykohnO7ovQFg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="2QwzWcDh0EGtl8_m1ylR0g" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAGBQAABgUAGfMcTCAAAAB3RJTUUH5wsSAhcxHYx/XQAAAtNJREFUWEftV0tPE1EU9leoKCZqATdIXCi68P1YaHTljpUbExPU+DYSxSXRiAhRE+OjpOoGqGji0oDUqnujRFosLZA+oNOZNm3StNMez7lz2s7QaWoybd3wJV/oPfc7p9/ce3rnssbT2tyDjCGhwZSRd8mApAs2mjEyYDbRMK4aqGBgE3jaKtBUr6NZDpFqmuiNBlo2wuyObSA9eQSJ8VGIO0eMfDcC8ms7+A7sBo9tQykPP1NMdtiFZmUe1aKaVJu+Q/+dZQb+dHZA+vc0VEROhfD1SzCztamYN7NlPQQvnoO8qrKoHFSTals3gJCHXxhXAM1E++/xrDlqaiDlmgTv9pZiMW+7DZKTn3jWHNYM5PMaGdmlCPhPHNFWAek/fgiy4RDPIlboCZYM5OIKZENBHiGweOT2DdEHtP+hy90oyvEkGkRtTlF4pMGSgcx8ABIfP/BIg/JmWCtG+z/4gKMaaIsyC/M80mDNgH8OokP9hqdMfXfDbEeb6IXUlymOIlATe/kMMgE/BzRYM4DFgt1nQY0ucwRAlSQInDqGvXAY1OUljmIcNaStrQFcTmo6emo9Ir23tP3XNVzqm1toa7sFiwvg298J0uMBjmhQ3jrKYoWTknL0sG5g704IXb1geNr09C9I//zBIwT9Ou7cBN++XXUwgEUDJ48a+kA0pa4xqRdo+etjAJfV244d/9XF0XKk3C5xKtZlC+YO7hGHjjT0kKPlkB2vxOFE2voY2LwWQlfOG5a9CIyFe66hZl0dDeAK0O8+GwnzTAkUo3cCaepmgF481AfJzxM8U0JyakLsP2lqbiCrMyDO/oH7PFOCbH9efDuSlnL0+GcD4kr2dBAS7514vRrFv2Mg49leTLY1wULXaYjTlY2ZGB+DxTNdmgF+CMqhXK2GU9SsfiUr0PRSWUVTbd5MgzQ30ECuGiAD/+M/4wJlMtBLH3TBRlHxtDb3/QX7mND9SuqzDgAAAABJRU5ErkJggg==" Reference="odp1DOy5HkmWfiSELJh_8w/HQk8uAL4uUykohnO7ovQFg" Selector="&lt;html app='msedge.exe' title='Máy lạnh Toshiba Inverter RAS-H10E2KCVG-V - 1HP - META.vn' /&gt;" Url="[linkMeta]" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="be3fdd65f8f1b8f8ac39e62ad5bacee5.jpg" xmlns="">00FXrSzIQkEmmp84nQhCwrA</imageRef>
+    </TargetApp>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="linkMeta" />
+    </scg:List>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

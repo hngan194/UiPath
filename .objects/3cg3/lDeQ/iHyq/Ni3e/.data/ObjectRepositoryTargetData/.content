@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zqwHjPXLgE2hOhqyrLcKDQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmaycholon.com/may-giat/may-giat-toshiba-inverter-12-kg-awduk1300kvsg" CVScreenId="86076c08-4a9e-4d02-8374-b4b3ea11018b" CvTextArea="1040, 813, 112, 24" CvTextArgument="HÉT HÀNG" CvType="Text" DesignTimeRectangle="1040, 813, 112, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='hethang' tag='STRONG' /&gt;" Guid="3333da63-0c08-4ba7-a83d-9b57e3d86700" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy giặt Toshiba Inverter 12 Kg AW-DUK1300KV(SG) T10/2025' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d873424b3f0ad1978771aa0e6e225def.png" xmlns="">0rEOR3CBIYkiGItLcf3NPLQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

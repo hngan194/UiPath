@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iAXMX23HREqE7qzT0ZjBdg" Reference="odp1DOy5HkmWfiSELJh_8w/pXBfmZE4kU6_WQcYKoIEtw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="dienmaycholon.com/tivi/smart-tivi-mini-led-toshiba-ai-4k-65-inch-65z670rp" CVScreenId="98dc4985-ff11-4e9f-a0d1-0727f450c60d" CvType="AnyWordGroup" DesignTimeRectangle="1247, 781, 169, 34" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='price_sale' parentid='product_detail' tag='STRONG' /&gt;" Guid="e45ab729-a2d5-4675-96a4-380c2df9df64" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Smart Tivi Mini LED Toshiba AI 4K 65 Inch 65Z670RP' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="583037b8857ed11b7f7bb38f252e41ff.png" xmlns="">0Me25Y1-Al0mQJAZgB3wpDw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

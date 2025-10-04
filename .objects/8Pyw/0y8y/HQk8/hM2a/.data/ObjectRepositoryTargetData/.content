@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CBg0NQMUDEeU5mX9b-7ilg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="meta.vn/smart-tivi-mini-led-toshiba-ai-4k-55-inch-55z670rp-p114663" CVScreenId="276ef82a-211d-47eb-b3fa-3e4e185e488f" CvTextArea="1161, 533, 90, 24" CvTextArgument="Còn hàng" CvType="Text" DesignTimeRectangle="1163, 526, 89, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Còn hàng' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Còn hàng' tag='SPAN' type='' class='stock stock-status stk_y' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Còn hàng' /&gt;" Guid="e2805ff6-3c8d-4ced-8ec3-5c405a541f5b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Smart Tivi Mini LED Toshiba AI 4K 55 inch 55Z670RP - META.vn' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="276ef82a-211d-47eb-b3fa-3e4e185e488f" CvTextArea="1005, 530, 101, 23" CvTextArgument="Trang thái:" CvType="Text" DesignTimeRectangle="1008, 526, 150, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Trạng thái:' class='info-spec-left' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Trạng thái:' /&gt;" Guid="7906b3fe-4eb4-45aa-93aa-51cd72262454" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ec05af9bcd6b9a6284054cfac326ccd1.png" xmlns="">0RtGaMp8m2Uq2EQCYI-gssg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

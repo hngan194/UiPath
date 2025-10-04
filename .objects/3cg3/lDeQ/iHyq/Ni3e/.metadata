@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SẢN PHẨM Ngừng kinh doa…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Ni3ey_KF0k2YGxpFGKrljw",
+  "Reference": "odp1DOy5HkmWfiSELJh_8w/Ni3ey_KF0k2YGxpFGKrljw",
+  "ParentRef": "odp1DOy5HkmWfiSELJh_8w/iHyqqnYYvUeEvBcdr2Vhtg",
+  "Created": "2025-10-04T04:37:20.8984254Z",
+  "Updated": "2025-10-04T04:37:20.8984254Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IzstWLcV20u-8ED8-K49qg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nguyenkim.com/may-lanh-toshiba-inverter-1-hp-ras-h10e2kcvg-v.html" CVScreenId="be624386-c1bc-48e0-a6d7-c28b3b02aafe" CvType="AnyWordGroup" DesignTimeRectangle="1151, 625, 243, 51" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='tygh_main_container' parentname='product_form_103450' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='tygh_main_container' parentname='product_form_103450' tag='SPAN' type='' class='nk-price-final' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:parentname='fuzzy' fuzzylevel:parentname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="60c625eb-a1ef-44a2-8105-3452146e6d2b" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy Lạnh Toshiba Inverter 1 HP RAS-H10E2KCVG-V Giá Tốt | Nguyễn Kim' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e91bdf11c3b57d206f1f4445b00ac76e.png" xmlns="">00oIHSJBmlEyBR8or2xxXsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Giá tại Thành phố Hồ Ch…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "sd9mCuRoDUOZTMVFfDDJYA",
+  "Reference": "odp1DOy5HkmWfiSELJh_8w/sd9mCuRoDUOZTMVFfDDJYA",
+  "ParentRef": "odp1DOy5HkmWfiSELJh_8w/9UY1s68wJUm3xwwV-8shRw",
+  "Created": "2025-10-04T08:17:22.0777365Z",
+  "Updated": "2025-10-04T08:17:22.0777365Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

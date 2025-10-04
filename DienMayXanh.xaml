@@ -1,0 +1,539 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="DienMayXanh" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="DienMayXanh_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable9" xmlns:sd1="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataRow10" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugade="clr-namespace:UiPath.GSuite.Activities.Drive.Enums;assembly=UiPath.GSuite.Activities" xmlns:ugam="clr-namespace:UiPath.GSuite.Activities.Models;assembly=UiPath.GSuite.Activities" xmlns:ugsm="clr-namespace:UiPath.GSuite.Sheets.Models;assembly=UiPath.GSuite" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.GSuite.Activities.Sheets.Enums</x:String>
+      <x:String>UiPath.GSuite.Activities.Models</x:String>
+      <x:String>UiPath.GSuite.Sheets.Enums</x:String>
+      <x:String>UiPath.GSuite.Sheets.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Drive.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.GSuite.Drive.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.GSuite.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow5</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.Python.Activities</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable8</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow4</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow6</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow7</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable9</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataRow10</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="DienMayXanh" sap:VirtualizedContainerService.HintSize="898.6666666666666,4552.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Int32" Default="1" Name="rowNumberDMX" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="ColumnIndex" />
+      <Variable x:TypeArguments="sd:DataTable9" Name="HeaderDataTable" />
+      <Variable x:TypeArguments="x:String" Name="FirstEmptyColumnLetter" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="NonNullColumnsCount" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="FirstEmptyColumnIndex" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uga:ReadRangeConnections x:TypeArguments="sd:DataTable9" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" RangeInformation="{x:Null}" Spreadsheet="{x:Null}" TemplateBrowserItemFriendlyName="{x:Null}" TemplateBrowserItemId="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Read Range" HasHeaders="False" sap:VirtualizedContainerService.HintSize="664,292" sap2010:WorkflowViewState.IdRef="ReadRangeConnections`1_1" ItemSelectionMode="Browse" Range="'Điện máy xanh'" ReadAs="Values" Result="[HeaderDataTable]" UseConnectionService="True" WorkingWithTemplateSpreadsheet="False">
+      <uga:ReadRangeConnections.ColumnNames>
+        <x:Array Type="x:String">
+          <x:String>Column A</x:String>
+          <x:String>Column B</x:String>
+          <x:String>Column C</x:String>
+          <x:String>Column D</x:String>
+          <x:String>Column E</x:String>
+          <x:String>Column F</x:String>
+          <x:String>Column G</x:String>
+          <x:String>Column H</x:String>
+          <x:String>Column I</x:String>
+          <x:String>Column J</x:String>
+          <x:String>Column K</x:String>
+          <x:String>Column L</x:String>
+          <x:String>Column M</x:String>
+          <x:String>Column N</x:String>
+          <x:String>Column O</x:String>
+          <x:String>Column P</x:String>
+          <x:String>Column Q</x:String>
+          <x:String>Column R</x:String>
+          <x:String>Column S</x:String>
+          <x:String>Column T</x:String>
+          <x:String>Column U</x:String>
+          <x:String>Column V</x:String>
+          <x:String>Column W</x:String>
+          <x:String>Column X</x:String>
+          <x:String>Column Y</x:String>
+          <x:String>Column Z</x:String>
+          <x:String>Column AA</x:String>
+          <x:String>Column AB</x:String>
+          <x:String>Column AC</x:String>
+        </x:Array>
+      </uga:ReadRangeConnections.ColumnNames>
+      <uga:ReadRangeConnections.FileIdBackup>
+        <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID0" StoredValue="Browse">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:ReadRangeConnections.FileIdBackup>
+      <uga:ReadRangeConnections.Item>
+        <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID0}" ConnectionDescriptor="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionKey="a7e1452a-d87d-4122-8ec6-f26f893464ac" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+          <ugam:DriveItemArgument.ParentIdFullPathHint>
+            <InArgument x:TypeArguments="x:String">
+              <Literal x:TypeArguments="x:String" Value="" />
+            </InArgument>
+          </ugam:DriveItemArgument.ParentIdFullPathHint>
+        </ugam:DriveItemArgument>
+      </uga:ReadRangeConnections.Item>
+      <uga:ReadRangeConnections.RangeMetadata>
+        <ugsm:RangeMetadataSlim ColumnStart="1" RangeType="Range" />
+      </uga:ReadRangeConnections.RangeMetadata>
+    </uga:ReadRangeConnections>
+    <Assign sap:VirtualizedContainerService.HintSize="664,118.66666666666667" sap2010:WorkflowViewState.IdRef="Assign_2">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[NonNullColumnsCount]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32" xml:space="preserve">[HeaderDataTable.Columns.Cast(Of DataColumn).Where(
+    Function(col) Not String.IsNullOrEmpty(HeaderDataTable.Rows(0)(col).ToString().Trim())
+).Count()]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign sap:VirtualizedContainerService.HintSize="664,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_4">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Int32">[FirstEmptyColumnIndex]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Int32">[NonNullColumnsCount + 1]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign sap:VirtualizedContainerService.HintSize="664,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_3">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[FirstEmptyColumnLetter]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">[Chr(64 + FirstEmptyColumnIndex)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <uga:WriteCellConnections ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" Cell="[FirstEmptyColumnLetter+&quot;1&quot;]" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Write Cell" HideCell="False" sap:VirtualizedContainerService.HintSize="664,344.6666666666667" sap2010:WorkflowViewState.IdRef="WriteCellConnections_2" ItemSelectionMode="Browse" RangeLocation="'Điện máy xanh'" UseConnectionService="True" WhatToWrite="[DateTime.Now.ToString(&quot;dd/MM/yyyy HH:mm&quot;)]">
+      <uga:WriteCellConnections.FileIdBackup>
+        <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID1" StoredValue="Browse">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:WriteCellConnections.FileIdBackup>
+      <uga:WriteCellConnections.Item>
+        <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID1}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+          <ugam:DriveItemArgument.ParentIdFullPathHint>
+            <InArgument x:TypeArguments="x:String">
+              <Literal x:TypeArguments="x:String" Value="" />
+            </InArgument>
+          </ugam:DriveItemArgument.ParentIdFullPathHint>
+        </ugam:DriveItemArgument>
+      </uga:WriteCellConnections.Item>
+    </uga:WriteCellConnections>
+    <uga:ForEachRowConnections x:TypeArguments="sd1:DataRow10" ConnectionAccountName="{x:Null}" Length="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" TemplateBrowserItemFriendlyName="{x:Null}" TemplateBrowserItemId="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" CurrentItemVariableName="CurrentRow" DisplayName="DMX" EmptyRowAction="Skip" HasHeaders="True" sap:VirtualizedContainerService.HintSize="664,3540" sap2010:WorkflowViewState.IdRef="ForEachRowConnections`1_1" ItemSelectionMode="Browse" Range="'Điện máy xanh'" ReadAs="Values" UseConnectionService="True" WorkingWithTemplateSpreadsheet="False">
+      <uga:ForEachRowConnections.Body>
+        <ActivityAction x:TypeArguments="sd1:DataRow10, x:Int32">
+          <ActivityAction.Argument1>
+            <DelegateInArgument x:TypeArguments="sd1:DataRow10" Name="CurrentRow" />
+          </ActivityAction.Argument1>
+          <ActivityAction.Argument2>
+            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentRowIndex" />
+          </ActivityAction.Argument2>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="662,3249.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="linkDMX" />
+              <Variable x:TypeArguments="x:String" Name="priceDMX" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Assign sap:VirtualizedContainerService.HintSize="628,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Int32">[rowNumberDMX]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Int32">[rowNumberDMX+1]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <uga:ReadCellConnections x:TypeArguments="x:String" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" Cell="[&quot;C&quot;+rowNumberDMX.ToString]" CellValueType="Text" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Read Cell" HideCell="False" sap:VirtualizedContainerService.HintSize="628,292" sap2010:WorkflowViewState.IdRef="ReadCellConnections`1_1" ItemSelectionMode="Browse" RangeLocation="'Điện máy xanh'" Result="[linkDMX]" UseConnectionService="True" WhatToRead="Values">
+              <uga:ReadCellConnections.FileIdBackup>
+                <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID3" StoredValue="Browse">
+                  <usau:BackupSlot.BackupValues>
+                    <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                  </usau:BackupSlot.BackupValues>
+                </usau:BackupSlot>
+              </uga:ReadCellConnections.FileIdBackup>
+              <uga:ReadCellConnections.Item>
+                <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID3}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+                  <ugam:DriveItemArgument.ParentIdFullPathHint>
+                    <InArgument x:TypeArguments="x:String">
+                      <Literal x:TypeArguments="x:String" Value="" />
+                    </InArgument>
+                  </ugam:DriveItemArgument.ParentIdFullPathHint>
+                </ugam:DriveItemArgument>
+              </uga:ReadCellConnections.Item>
+            </uga:ReadCellConnections>
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Máy lạnh Toshiba Inverter 1 HP RAS-H10E2" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="628,2444.6666666666665" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="3a629b94-0009-40bc-b877-6d5cf4523ac4" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="594,2193.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NCheckState DisplayName="Check App State 'SẢN PHẨM Ngừng kinh doa…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="560,2130.6666666666665" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="3a629b94-0009-40bc-b877-6d5cf4523ac4" Version="V5">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="558,168" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="434,108" sap2010:WorkflowViewState.IdRef="Assign_5">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[priceDMX]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">Hết hàng</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="558,1706" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="524,1646" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+                            <TryCatch.Try>
+                              <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="522,190" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NGetText DisplayName="Get Text 'Giá tại Thành phố Hồ Ch…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,130" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="3a629b94-0009-40bc-b877-6d5cf4523ac4" TextString="[priceDMX]" Version="V5">
+                                  <uix:NGetText.Target>
+                                    <uix:TargetAnchorable BrowserURL="dienmayxanh.com/quat/toshiba-f-lsa20-h-vn" CVScreenId="74668d52-96c1-4ed1-b3a0-f2e8d1bd9409" ContentHash="3KCTmHjMNUakuzIwoYxoCw" CvType="AnyWordGroup" DesignTimeRectangle="1157, 743, 224, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;strong' isleaf='1' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' isleaf='1' tag='STRONG' class='' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='.000' /&gt;" Guid="b3aabcaf-b1fb-4be5-9bc7-c5f036a6ccea" InformativeScreenshot="fd4011c5e3a86eb9dfe35efb1f024f41.png" Reference="odp1DOy5HkmWfiSELJh_8w/qqFFsqLACESKF-7Jh9k1CA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Quạt đứng Toshiba F-LSA20(H)VN - chính hãng, giá tốt | Điện máy XANH' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="377d7672-7380-4cf3-a3da-fe07c1e4fda9" CvTextArea="1179, 564, 146, 17" CvTextArgument="Online Giá Ré Quá" CvType="Text" DesignTimeRectangle="1157, 712, 224, 23" FuzzySelectorArgument="&lt;webctrl type='' tag='B' class='' aaname='Online Giá Rẻ Quá' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Online Giá Rẻ Quá' /&gt;" Guid="343c4938-b863-4148-ab8c-57f7a51b2c5c" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NGetText.Target>
+                                </uix:NGetText>
+                              </Sequence>
+                            </TryCatch.Try>
+                            <TryCatch.Catches>
+                              <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_3">
+                                <ActivityAction x:TypeArguments="s:Exception">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="522,1200.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="488,1140.6666666666667" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                                      <TryCatch.Try>
+                                        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="486,190" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <uix:NGetText DisplayName="Get Text 'Loại dịch vụ lắp đặt'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,130" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="3a629b94-0009-40bc-b877-6d5cf4523ac4" TextString="[priceDMX]" Version="V5">
+                                            <uix:NGetText.Target>
+                                              <uix:TargetAnchorable BrowserURL="dienmayxanh.com/tivi/smart-tivi-mini-led-toshiba-ai-4k-65-inch-65z670rp" CVScreenId="73cf21e6-f7d9-4531-97b9-93e5caf7fa0a" ContentHash="zCwHbeyhwUuGdxyX4NevXg" CvType="AnyWordGroup" DesignTimeRectangle="1530, 666, 100, 21" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;b' tag='B' /&gt;" Guid="f4074c6e-497e-468d-b86a-25904207a0f0" InformativeScreenshot="2f9f653406523f5da6ac279543efdcae.png" Reference="odp1DOy5HkmWfiSELJh_8w/U0fnLBYl1Ui2xM-7d5HMTQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Smart Tivi Mini LED Toshiba 65Z670RP AI 4K 65 Inch' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                <uix:TargetAnchorable.Anchors>
+                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                    <uix:Target DesignTimeRectangle="1145, 433, 517, 173" FuzzySelectorArgument="&lt;webctrl class='bs_title' tag='DIV' type='' aaname='                                   ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Online Giá Rẻ Quá&amp;#xA;Kết thúc vào&amp;#xA;23:59 | 31/10&amp;#xA;Tại Thành phố Hồ Chí Minh' /&gt;" Guid="37e27d94-88ca-4dd1-b6e6-c8b0ae198c56" SearchSteps="FuzzySelector" />
+                                                  </scg:List>
+                                                </uix:TargetAnchorable.Anchors>
+                                              </uix:TargetAnchorable>
+                                            </uix:NGetText.Target>
+                                          </uix:NGetText>
+                                        </Sequence>
+                                      </TryCatch.Try>
+                                      <TryCatch.Catches>
+                                        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                                          <ActivityAction x:TypeArguments="s:Exception">
+                                            <ActivityAction.Argument>
+                                              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                            </ActivityAction.Argument>
+                                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="486,695.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="452,635.3333333333334" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                                                <TryCatch.Try>
+                                                  <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <uix:NGetText DisplayName="Get Text 'I'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="3a629b94-0009-40bc-b877-6d5cf4523ac4" TextString="[priceDMX]" Version="V5">
+                                                      <uix:NGetText.Target>
+                                                        <uix:TargetAnchorable BrowserURL="dienmayxanh.com/tivi/smart-tivi-mini-led-toshiba-ai-4k-55-inch-55z670rp" CVScreenId="f2ea4351-b1d0-4451-b61d-505967e488b0" ContentHash="COmBbaeeAUu5xs1iTpzr3g" CvType="AnyWordGroup" DesignTimeRectangle="1549, 714, 99, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' class='active' /&gt;&lt;webctrl tag='B' /&gt;" Guid="de7ed2b5-82c7-417c-b6b7-3e847656b88e" InformativeScreenshot="c4948e397445aa40e18c552ff922970a.png" Reference="odp1DOy5HkmWfiSELJh_8w/msa62iFyUE-hfRx2XMPeLw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Smart Tivi Mini LED Toshiba AI 4K 55 inch 55Z670RP - giá tốt, có trả góp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NGetText.Target>
+                                                    </uix:NGetText>
+                                                  </Sequence>
+                                                </TryCatch.Try>
+                                                <TryCatch.Catches>
+                                                  <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                                                    <ActivityAction x:TypeArguments="s:Exception">
+                                                      <ActivityAction.Argument>
+                                                        <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                                      </ActivityAction.Argument>
+                                                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                        <uix:NGetText DisplayName="Get Text 'Giá tại Thành phố Hồ Ch…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="3a629b94-0009-40bc-b877-6d5cf4523ac4" TextString="[priceDMX]" Version="V5">
+                                                          <uix:NGetText.Target>
+                                                            <uix:TargetAnchorable BrowserURL="dienmayxanh.com/binh-dun-sieu-toc/toshiba-15-lit-kt-15ds1pv" CVScreenId="47823a23-c6b2-4816-a5b0-ba8b3d117850" ContentHash="7HMD_L40_U6tZD8SB4I0hQ" CvType="AnyWordGroup" DesignTimeRectangle="1145, 333, 100, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='box-price-present' tag='P' /&gt;" Guid="3e68ed64-9e87-4f15-bcca-893d16f9d8fe" InformativeScreenshot="5c4df35742aebc7dd03accf6c29106b7.png" Reference="odp1DOy5HkmWfiSELJh_8w/sd9mCuRoDUOZTMVFfDDJYA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bình đun siêu tốc Toshiba 1.5 lít KT-15DS1PV - giá rẻ, giao ngay' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                              <uix:TargetAnchorable.Anchors>
+                                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                  <uix:Target CVScreenId="47823a23-c6b2-4816-a5b0-ba8b3d117850" CvElementArea="1379, 787, 23, 19" CvTextArea="1143, 788, 234, 16" CvTextArgument="Giá tai Thành phó Hò Chí Minh" CvType="ArrowButton" DesignTimeRectangle="1145, 302, 517, 19" FullSelectorArgument="&lt;webctrl id='location-detail' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='location-detail' tag='DIV' type='' class='box04__txt' aaname='     Giá tại  ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Giá tại Thành phố Hồ Chí Minh' /&gt;" Guid="35977d21-30ed-45e2-9e2a-d8bffb4b1cd3" SearchSteps="Selector, FuzzySelector, CV" />
+                                                                </scg:List>
+                                                              </uix:TargetAnchorable.Anchors>
+                                                            </uix:TargetAnchorable>
+                                                          </uix:NGetText.Target>
+                                                        </uix:NGetText>
+                                                      </Sequence>
+                                                    </ActivityAction>
+                                                  </Catch>
+                                                </TryCatch.Catches>
+                                                <TryCatch.Finally>
+                                                  <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </Sequence>
+                                                </TryCatch.Finally>
+                                              </TryCatch>
+                                            </Sequence>
+                                          </ActivityAction>
+                                        </Catch>
+                                      </TryCatch.Catches>
+                                      <TryCatch.Finally>
+                                        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="486,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </Sequence>
+                                      </TryCatch.Finally>
+                                    </TryCatch>
+                                  </Sequence>
+                                </ActivityAction>
+                              </Catch>
+                            </TryCatch.Catches>
+                            <TryCatch.Finally>
+                              <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="522,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </TryCatch.Finally>
+                          </TryCatch>
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable BrowserURL="dienmayxanh.com/may-giat/toshiba-inverter-12-kg-aw-duk1300kv-sg" CVScreenId="75c3a188-e79f-446e-bb46-2e6a9e1a7ad2" ContentHash="Cl2w4kisiE6hOAZGgPhFGQ" CvTextArea="1190, 524, 388, 27" CvTextArgument="SÀN PHÁM NGÙNG KINH DOANH" CvType="Text" DesignTimeRectangle="1192, 525, 645, 31" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;strong' isleaf='1' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' isleaf='1' tag='STRONG' class='productstatus ' aaname='SẢN PHẨM Ngừng kinh doanh' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='SẢN PHẨM NGỪNG KINH DOANH' /&gt;" Guid="714fd9fa-21a1-4f88-976c-1d0e3f12f4c0" InformativeScreenshot="ac51144d55d2d2d461829e9d568af2d4.png" Reference="odp1DOy5HkmWfiSELJh_8w/bDixSgLejUKG7VHfFhmrHA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Máy giặt Toshiba Inverter 12 kg AW-DUK1300KV(SG) - giá tốt, trả góp 0%' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NCheckState.Target>
+                    </uix:NCheckState>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="4xYXwQzvOUOicRrxsGJGVQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAUXSURBVGhDxZqxa1RBEMYD1nZ29v4B6dMfGkECdqawNKVNCitL0wgWKSwSEoSAhYiCBNIoXqEgRMEiaSwCWigIAYUUkXV+7+14c+/mXnbf24sDH3f3dnZ3Zvab2X3v3VxfWdwIFxY3w+Xrm2EgWBVsC4aCA8FRBN+5Rhs6A/rQNw5z/iKTXxJDlqJRGPhbEBJwKvgp2BesCwYy1sU47OwlRpsoYgDGeEbmAMdZnRWCEqcpL0SJSQSlDG+CMXFkqTi1ZNArghdxEm/ykmBF1lnpOH0/kcFITjjuTTZLsBrz0Yx8YRllgGUBCedNkIRrGzXsb9t+BgjcIJqULiWNv/00hMfvQ3jzJYTdwxAevA7h5hNffwoow3lOSAfKYxHjP30LY3L6J4Tnn7OdYCUWonntIorzsYM3UBYw1JOT0xDu72XTaXhmYlOHRZFq4w2QBSJ8+CNa7AjOeQ7c2BpHo329tcSKAhtUkVKZ4wCft3bqHHl3VOcLnw/fToxLiV2K5o6LNFDrSZhmp85ooxDJrA5clc97u/V1KzhAW2PcIUyJZo9EGtYair2AcXeeTa4CSUykbRKju/UhKkQ5Pqn7q5MGMGQlml2LXOgdfSYiWvYTUIkwTqnxaFgbj44CrtNuherVUqnGV0EucMbxFJOAAXdfhrD6agQMh9f6G4rwiVFEVq8DKhIOsFoK9g5vrohRLognHNL2TGMWiDLGs+RwWAF/iby99vW41iW69jrG4yzOKZwK1MR65YB8oe533rSgANGygjNE1qMF12m3gqOM443fgv1qX5Av0Kdz6SRScNsKFCDS33/FC1F2PtY5YIUVgF4dHIBGAxzgjspTSAJchxpWKJ+USSqOCobCdSqQFfpCH6jojX8GVnGAGxSvcQJwkygScQW/MRbOK0hSYK+hg6E4wSoo+J3A92nYxoGk8kmEMMqjhZZDBQaRF6yEAid0HKvbMfKKIQ7AJa9xDEw2jRa0qV6boz2N9XCAA8kJ3DwawF9ywBqW6mghHCU7AP9JQLvZ4JDH3xRHC6FyIIlCwG40AOMxyoLrJDdGK3Dc0/XmyERFoc5nIKoKkVXwG0P5tFCHrS7wVi8TVRInl1EF0cMAdlaSVcGO2owyoA+0srrs0jjVHDsTVRnN3shIRpKS5FQhaUneZqLiAKsAlaxAK6vXAeRutZFlHyUwirJohahSPjXiVpfzj3UWYV/oWZU4v1VHCQ5zrXmAEUymYOmbTxughMdp+k67WbFjNvsloD7MxeN06408dMEIBbssKwCvFeh4fQHUsrrQh/52TG/1zkB9nEbkx9QbGvhLzbdCmaSNCS2afS1Uh2hjsJWW28dpqE+iKvKDW8qJZ0EMqDcrVliBjste0cy7T8isSNxSjr9TkIsTN/UY6d2s4FRGtP6BPpRfEt4KtMoYj4KzHM0eiVx0VwG+YrSCaEGrpl4KMJKbFxzQ8fieeU7yH6sg0jhRUokY/FTw27bnAqrY8UAGfSid/oMtxKtIRK0J294FPcZrf7SIiFKxh7uFsZf81kaUeStT9DFjTxDQvLc10qH3C45CwPi0dwNW4Jp0xIn/uRLdjLciA0Cn7CN3AfC0sPtLPisyEHsEx+7ku7cegLZrU2t9V4klFkrN6kU3wSHq/PVgdv+hIDIyCRse73FLrIgavkyQ4jSzl+gI+cEfNlgVlj5lZdBBlwBw/lo4V8ObwnJHZxYErAwOEVEMxDHAd3Z42tDB6AIcn5v7C2FqMILQ5k4qAAAAAElFTkSuQmCC" InformativeScreenshot="24cc58ec25639ba738a83cd0b417e5fa.jpg" Reference="odp1DOy5HkmWfiSELJh_8w/9UY1s68wJUm3xwwV-8shRw" Selector="&lt;html app='msedge.exe' title='Máy lạnh Toshiba Inverter 1 HP RAS-H10E2KCVG-V, giá rẻ, chính hãng' /&gt;" Url="[linkDMX]" Version="V2" />
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+            <uga:WriteCellConnections ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" Spreadsheet="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="Danh sách sản phẩm" BrowserItemId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" Cell="[FirstEmptyColumnLetter+rowNumberDMX.ToString]" ConnectionId="a7e1452a-d87d-4122-8ec6-f26f893464ac" DisplayName="Write Cell" HideCell="False" sap:VirtualizedContainerService.HintSize="628,335.3333333333333" sap2010:WorkflowViewState.IdRef="WriteCellConnections_1" ItemSelectionMode="Browse" RangeLocation="'Điện máy xanh'" UseConnectionService="True" WhatToWrite="[priceDMX]">
+              <uga:WriteCellConnections.FileIdBackup>
+                <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID4" StoredValue="Browse">
+                  <usau:BackupSlot.BackupValues>
+                    <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                  </usau:BackupSlot.BackupValues>
+                </usau:BackupSlot>
+              </uga:WriteCellConnections.FileIdBackup>
+              <uga:WriteCellConnections.Item>
+                <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID4}" ConnectionDescriptor="{x:Null}" ConnectionKey="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+                  <ugam:DriveItemArgument.ParentIdFullPathHint>
+                    <InArgument x:TypeArguments="x:String">
+                      <Literal x:TypeArguments="x:String" Value="" />
+                    </InArgument>
+                  </ugam:DriveItemArgument.ParentIdFullPathHint>
+                </ugam:DriveItemArgument>
+              </uga:WriteCellConnections.Item>
+            </uga:WriteCellConnections>
+          </Sequence>
+        </ActivityAction>
+      </uga:ForEachRowConnections.Body>
+      <uga:ForEachRowConnections.ColumnNames>
+        <x:Array Type="x:String">
+          <x:String>SKU</x:String>
+          <x:String>Tên sản phẩm</x:String>
+          <x:String>Link</x:String>
+          <x:String>04/10/2025 15:21</x:String>
+          <x:String>04/10/2025 16:30</x:String>
+          <x:String>04/10/2025 17:43</x:String>
+        </x:Array>
+      </uga:ForEachRowConnections.ColumnNames>
+      <uga:ForEachRowConnections.FileIdBackup>
+        <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID2" StoredValue="Browse">
+          <usau:BackupSlot.BackupValues>
+            <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+          </usau:BackupSlot.BackupValues>
+        </usau:BackupSlot>
+      </uga:ForEachRowConnections.FileIdBackup>
+      <uga:ForEachRowConnections.Item>
+        <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID2}" ConnectionDescriptor="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1iqTvcVsdR-GuS5HXdHtyVSz9ggm3S_uZqn1TBnmi1OI/edit?usp=drivesdk" ConnectionKey="a7e1452a-d87d-4122-8ec6-f26f893464ac" FriendlyName="Danh sách sản phẩm" FullPathHint="RPA/CUỐI KỲ/Danh sách sản phẩm" InputMode="Browse">
+          <ugam:DriveItemArgument.ParentIdFullPathHint>
+            <InArgument x:TypeArguments="x:String">
+              <Literal x:TypeArguments="x:String" Value="" />
+            </InArgument>
+          </ugam:DriveItemArgument.ParentIdFullPathHint>
+        </ugam:DriveItemArgument>
+      </uga:ForEachRowConnections.Item>
+      <uga:ForEachRowConnections.RangeMetadata>
+        <ugsm:RangeMetadataSlim ColumnStart="1" RangeType="Range" />
+      </uga:ForEachRowConnections.RangeMetadata>
+    </uga:ForEachRowConnections>
+  </Sequence>
+</Activity>
